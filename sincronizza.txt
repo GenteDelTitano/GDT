@@ -1,0 +1,43 @@
+--- INIZIO SINCRONIZZAZIONE UNIDIREZIONALE ---
+DA (Sorgente): c:\Users\Luciano\Desktop\Soggetti Comunita\GDT
+A  (Destinazione): d:\Desktop\Soggetti Comunita\GDT
+============================================================
+[CANCELLATO] File non presente in DA: content\documenti\output_compresso.pdf
+[AGGIORNATO DA => A] index.html (DA più recente)
+[AGGIORNATO DA => A] .git\COMMIT_EDITMSG (DA più recente)
+[AGGIORNATO DA => A] .git\FETCH_HEAD (DA più recente)
+[AGGIORNATO DA => A] .git\index (DA più recente)
+[AGGIORNATO DA => A] content\home.html (DA più recente)
+[AGGIORNATO DA => A] immagini\auguri_2026_2027.jpg (Nuovo su A)
+[AGGIORNATO DA => A] .git\logs\HEAD (DA più recente)
+[AGGIORNATO DA => A] .git\logs\refs\heads\main (DA più recente)
+[AGGIORNATO DA => A] .git\logs\refs\remotes\origin\HEAD (DA più recente)
+[AGGIORNATO DA => A] .git\logs\refs\remotes\origin\main (DA più recente)
+[AGGIORNATO DA => A] .git\objects\03\658ef526976dbdadf220ef618c5b9c1762b952 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\04\bf3cf3191773f100c8094690921f53b19f6fdf (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\10\1589b08851901a4e443ff914369dc399666d6a (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\27\d5f6aa63ca55051b32e7e54161d196fb1cb998 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\2d\74a69e0157466a6876eda62e556362127ae291 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\32\a876017fe57999a4fd65640c475d522ec555b7 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\38\8e879af7d8602416fc8779452ee6349cbdafb5 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\39\c89428f31a67abeba7ef870a58c12addab1183 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\3f\a6d5811f6a6bbdf7524f88c3a726dff4727fa7 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\43\233042a50a21f23cd9c79eeddb581484d33678 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\59\8351383799c5ec01eab9c192ce36bf444a2903 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\74\dfb6ff6f4acbe8b854ea0d5d5f321aee3647e5 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\8c\726d747563689b13d515235c2e6e4a15c17939 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\8f\0265a36acb86b5a8886c9e968032b961440d03 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\9c\753cb4a5e02bc17bcad4c5c2ad167618bb9412 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\ce\027a188f3afb2a23ff538058993ab2a84329c3 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\d0\232572e88ec176a4efe0d09c4fc0d65ea08efe (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\d8\d7f46b5967f42959cd4f53785e24e22a8fd8a4 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\e2\1c005cf4174758ce0993469d594a90b7bfba99 (Nuovo su A)
+[AGGIORNATO DA => A] .git\objects\f2\edb6b746f9881adb03a7b3cef42e83343583d2 (Nuovo su A)
+[AGGIORNATO DA => A] .git\refs\heads\main (DA più recente)
+[AGGIORNATO DA => A] .git\refs\remotes\origin\HEAD (DA più recente)
+[AGGIORNATO DA => A] .git\refs\remotes\origin\main (DA più recente)
+============================================================
+File(s) Aggiornati (Origine => Destinazione): 33
+File(s) Cancellati (Solo su Destinazione): 1
+File(s) Elaborati: 1081
+Sincronizzazione completata con successo!
