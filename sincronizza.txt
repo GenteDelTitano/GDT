@@ -1,16 +1,16 @@
 --- INIZIO SINCRONIZZAZIONE UNIDIREZIONALE ---
 DA (Sorgente): C:\Users\Luciano\Desktop\Soggetti Comunita\GDT
-A  (Destinazione): D:/Prove
+A  (Destinazione): E:\Desktop\Soggetti Comunita\GDT
 ============================================================
 ============================================================
 Numero file aggiornati (Origine => Destinazione): 0
 Numero file cancellati (Solo su Destinazione): 0
 Numero cartelle vuote eliminate DA: 0
 Numero cartelle vuote eliminate A: 0
-Dati elaborati DA: 165.90 MB
-Dati elaborati A: 165.90 MB
-Numero file DA: 311
-Numero file A: 310
-Totale file elaborati: 621
+Dati elaborati DA: 165.92 MB
+Dati elaborati A: 165.92 MB
+Numero file DA: 326
+Numero file A: 326
+Totale file elaborati: 652
 Sincronizzazione completata con successo!
 ============================================================
